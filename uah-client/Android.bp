@@ -4,6 +4,8 @@
 //
 
 cc_library_shared {
+    // Disabled: stock odm prebuilt in vendor/oneplus/sm8650-common overrides for CamPerf/UAH.
+    enabled: false,
     name: "liboplus-uah-client",
     device_specific: true,
     srcs: [
